@@ -6,7 +6,7 @@
 - **纸面主题**：圆角纸张、任务卡和控件，保留绿色强调、纸纹、横线和胶带。
 - **DSH 默认**：恢复宿主原有外观。
 
-支持版本：**DSH 0.2.2-rc.1 Web renderer**，Node.js 24。桌面窗口外框不属于 Web renderer。其他版本需重新核验宿主接口与 token，不能据此声称兼容。
+支持版本：**DSH >=0.2.2-rc.1 <0.3.0 Web renderer**（已验证支持至 `0.2.2-rc.5`），Node.js 24。桌面窗口外框不属于 Web renderer。其他版本需重新核验宿主接口与 token，不能据此声称兼容。
 
 ## 界面预览
 
@@ -33,7 +33,7 @@ dsh plugin --profile web add @tavlo-dsh/dsh-plugin-paper-theme
 
 ```powershell
 npm pack
-dsh plugin --profile web add ./tavlo-dsh-dsh-plugin-paper-theme-0.1.2.tgz
+dsh plugin --profile web add ./tavlo-dsh-dsh-plugin-paper-theme-0.1.3.tgz
 ```
 
 也可通过插件管理安装本地目录，或 `dsh plugin --profile web add <此目录的绝对路径>`。更新后，若正在运行的 Host 仍使用旧的 Client 入口，需重启 Host 并刷新页面。
